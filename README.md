@@ -39,3 +39,7 @@ The archived PM10 observations, the forecasts made from them and the trained che
 ## Edited training scripts
 
 In `mlp_training_source/` and `early_learning/training_source/`, server paths, the host name check and the GPU identifier were replaced after the experiments. Paths now start from the environment variable `EXPERIMENT_ROOT` (default `runs`), and the GPU is taken from `CUDA_VISIBLE_DEVICES`. `equal_updates_replay.py` imports `revision_pm10.py`, so add `early_learning/training_source` to `PYTHONPATH` to run it. The model, loss, optimizer and evaluation code was not changed. The SHA-256 values recorded in `early_learning/protocol/` refer to the scripts before this edit.
+
+## License
+
+The code and the per-seed results are released under the MIT License (see `LICENSE`).
