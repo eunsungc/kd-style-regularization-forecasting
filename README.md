@@ -14,6 +14,14 @@ Code and per-seed results for the paper "Evaluating KD-Style Regularization and 
 | `diagnostics/` | Trajectory example and block-resampling notes |
 | `docs/` | File descriptions and units of analysis |
 
+## Tables S1–S3
+
+The paper cites three tables that are kept here, in [`additional_analyses/tables/Supplementary_Tables_S1_S3.docx`](additional_analyses/tables/Supplementary_Tables_S1_S3.docx).
+
+- Table S1: updates to the original same-seed thresholds in the synthetic MLP study
+- Table S2: original paired contrasts
+- Table S3: update counts and clean errors in the synthetic MLP study with 40 new seeds
+
 ## Reproduce the reported numbers
 
 These commands run on a CPU from the repository root. They need Python 3.10 or later, and all but the first two need NumPy, SciPy and Matplotlib.
