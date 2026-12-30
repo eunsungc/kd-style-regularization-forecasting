@@ -34,7 +34,7 @@ With PyTorch, `additional_analyses/code/train_synthetic_mlp.py` retrains the syn
 
 ## Data not included
 
-The archived PM10 observations, the forecasts made from them and the trained checkpoints are not included, because the authors have no documented permission to redistribute the observations. The PM10 results are given as errors per seed. The PM10 training scripts can be read but cannot be run without those arrays.
+The PM10 observations were obtained from AirKorea (https://www.airkorea.or.kr). The processed PM10 arrays, the forecasts made from them and the trained checkpoints are not included. The PM10 results are given as errors per seed. The PM10 training scripts can be read but cannot be run without those arrays.
 
 ## Edited training scripts
 

@@ -1,6 +1,6 @@
 # PM10 and synthetic MLP analyses
 
-These files accompany the PM10 and advection–diffusion experiments. They contain training-seed metrics, summary tables, and code for comparing the MSE and smoothness MLPs at the same optimizer update. The PM10 four-arm threshold analysis is also included. The raw PM10 observations and model checkpoints are excluded because permission for public redistribution of the archived observations is undocumented.
+These files accompany the PM10 and advection–diffusion experiments. They contain training-seed metrics, summary tables, and code for comparing the MSE and smoothness MLPs at the same optimizer update. The PM10 four-arm threshold analysis is also included. The PM10 observations were obtained from AirKorea (https://www.airkorea.or.kr). The processed arrays and model checkpoints are not included.
 
 ## Reproduce Table 21 (PM10)
 
