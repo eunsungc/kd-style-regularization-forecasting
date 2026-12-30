@@ -1,0 +1,5 @@
+﻿model,leads,step93_kl_improved,step93_kl_smooth_improved,step400_kl_improved,step400_kl_smooth_improved
+full_lstm,4–7,4/4,4/4,1/4,4/4
+full_lstm,8–11,4/4,4/4,1/4,4/4
+small_lstm,4–7,4/4,4/4,3/4,4/4
+small_lstm,8–11,4/4,4/4,2/4,2/4

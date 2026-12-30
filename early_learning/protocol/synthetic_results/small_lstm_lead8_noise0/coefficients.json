@@ -1,0 +1,6 @@
+{
+  "alpha": 0.1,
+  "beta": 0.001,
+  "temperature": 3,
+  "provenance": "capacity study KL alpha; model-independent transfer of original MLP pilot beta"
+}

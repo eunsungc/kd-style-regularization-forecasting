@@ -1,0 +1,125 @@
+Tables 8 and 9 (U, Reach) and Table 10 (update contrasts)
+4 0.0 threshold 0.148413 {'mse': ('264.8', 5), 'kl': ('268.0', 5), 'smooth': ('268.0', 5), 'both': ('268.8', 5)}
+     smooth - mse, capped updates 3.20000 [-3.27573, 9.67573]
+     both - mse, capped updates 4.00000 [-21.80750, 29.80750]
+4 0.1 threshold 0.258136 {'mse': ('334.4', 2), 'kl': ('342.4', 2), 'smooth': ('342.4', 2), 'both': ('332.8', 2)}
+     smooth - mse, capped updates 8.00000 [-29.66153, 45.66153]
+     both - mse, capped updates -1.60000 [-40.32718, 37.12718]
+4 0.25 threshold 0.557295 {'mse': ('239.2', 3), 'kl': ('234.4', 3), 'smooth': ('235.2', 3), 'both': ('232.0', 3)}
+     smooth - mse, capped updates -4.00000 [-15.64784, 7.64784]
+     both - mse, capped updates -7.20000 [-20.52694, 6.12694]
+4 0.5 threshold 1.081992 {'mse': ('400.0', 0), 'kl': ('344.8', 1), 'smooth': ('289.6', 2), 'both': ('287.2', 2)}
+     smooth - mse, capped updates -110.40000 [-299.28317, 78.48317]
+     both - mse, capped updates -112.80000 [-305.23469, 79.63469]
+8 0.0 threshold 0.139001 {'mse': ('244.8', 5), 'kl': ('240.0', 5), 'smooth': ('245.6', 5), 'both': ('236.0', 5)}
+     smooth - mse, capped updates 0.80000 [-4.64070, 6.24070]
+     both - mse, capped updates -8.80000 [-17.68462, 0.08462]
+8 0.1 threshold 0.251574 {'mse': ('156.0', 5), 'kl': ('154.4', 5), 'smooth': ('148.8', 5), 'both': ('148.8', 5)}
+     smooth - mse, capped updates -7.20000 [-25.24476, 10.84476]
+     both - mse, capped updates -7.20000 [-25.24476, 10.84476]
+8 0.25 threshold 0.537215 {'mse': ('85.6', 5), 'kl': ('84.8', 5), 'smooth': ('82.4', 5), 'both': ('82.4', 5)}
+     smooth - mse, capped updates -3.20000 [-5.42116, -0.97884]
+     both - mse, capped updates -3.20000 [-5.42116, -0.97884]
+8 0.5 threshold 1.022798 {'mse': ('74.4', 5), 'kl': ('74.4', 5), 'smooth': ('72.8', 5), 'both': ('72.0', 5)}
+     smooth - mse, capped updates -1.60000 [-7.26286, 4.06286]
+     both - mse, capped updates -2.40000 [-6.84231, 2.04231]
+
+Table 20 (update 93) and the validation-selected checkpoints
+p93,4,0.0 mse 0.18979 filtered 0.18901 trained 0.18976 trained - filtered 0.00075 [0.00054, 0.00096]
+p93,4,0.1 mse 0.19281 filtered 0.19196 trained 0.19277 trained - filtered 0.00080 [0.00041, 0.00120]
+p93,4,0.25 mse 0.20745 filtered 0.20142 trained 0.20723 trained - filtered 0.00581 [0.00362, 0.00799]
+p93,4,0.5 mse 0.24925 filtered 0.23628 trained 0.24100 trained - filtered 0.00473 [0.00344, 0.00601]
+p93,8,0.0 mse 0.17794 filtered 0.17783 trained 0.17784 trained - filtered 0.00001 [-0.00027, 0.00029]
+p93,8,0.1 mse 0.18004 filtered 0.17405 trained 0.18019 trained - filtered 0.00614 [0.00344, 0.00885]
+p93,8,0.25 mse 0.19399 filtered 0.18448 trained 0.19091 trained - filtered 0.00643 [0.00293, 0.00993]
+p93,8,0.5 mse 0.23482 filtered 0.23612 trained 0.24333 trained - filtered 0.00721 [0.00186, 0.01256]
+best,4,0.0 mse 0.14641 filtered 0.14597 trained 0.14660 trained - filtered 0.00063 [0.00011, 0.00114]
+best,4,0.1 mse 0.16049 filtered 0.15970 trained 0.16012 trained - filtered 0.00043 [-0.00075, 0.00160]
+best,4,0.25 mse 0.19064 filtered 0.18221 trained 0.18824 trained - filtered 0.00602 [0.00201, 0.01004]
+best,4,0.5 mse 0.24494 filtered 0.22980 trained 0.23868 trained - filtered 0.00887 [0.00760, 0.01014]
+best,8,0.0 mse 0.13640 filtered 0.13636 trained 0.13636 trained - filtered 0.00000 [-0.00024, 0.00024]
+best,8,0.1 mse 0.15064 filtered 0.14640 trained 0.14894 trained - filtered 0.00253 [0.00050, 0.00456]
+best,8,0.25 mse 0.18372 filtered 0.17399 trained 0.17730 trained - filtered 0.00331 [-0.00201, 0.00863]
+best,8,0.5 mse 0.23540 filtered 0.23721 trained 0.24081 trained - filtered 0.00361 [-0.01522, 0.02243]
+
+Table S3 (40 seeds; capped updates, smooth - mse and both - mse)
+4 0.0 {'mse': ('280.6', 36), 'smooth': ('281.7', 36), 'both': ('276.0', 35)} 1.10000 [-1.45832, 3.65832] | -4.60000 [-10.07019, 0.87019]
+4 0.1 {'mse': ('320.1', 15), 'smooth': ('313.4', 17), 'both': ('315.3', 16)} -6.70000 [-17.43591, 4.03591] | -4.80000 [-14.53912, 4.93912]
+4 0.25 {'mse': ('277.5', 18), 'smooth': ('248.4', 22), 'both': ('223.9', 26)} -29.10000 [-53.73094, -4.46906] | -53.60000 [-84.82915, -22.37085]
+4 0.5 {'mse': ('319.0', 11), 'smooth': ('256.0', 20), 'both': ('255.9', 20)} -63.00000 [-100.23887, -25.76113] | -63.10000 [-100.71417, -25.48583]
+8 0.0 {'mse': ('228.9', 40), 'smooth': ('229.4', 40), 'both': ('224.6', 40)} 0.50000 [-0.98248, 1.98248] | -4.30000 [-6.49458, -2.10542]
+8 0.1 {'mse': ('173.3', 37), 'smooth': ('150.5', 40), 'both': ('149.8', 40)} -22.80000 [-37.60910, -7.99090] | -23.50000 [-36.75398, -10.24602]
+8 0.25 {'mse': ('91.5', 40), 'smooth': ('87.1', 40), 'both': ('86.6', 40)} -4.40000 [-5.55152, -3.24848] | -4.90000 [-6.24287, -3.55713]
+8 0.5 {'mse': ('113.9', 35), 'smooth': ('72.1', 40), 'both': ('71.8', 40)} -41.80000 [-76.20185, -7.39815] | -42.10000 [-76.36501, -7.83499]
+
+Table 15, lead 4
+mse 91.4 16.335 12.908 
+kl 152.8 15.667 12.332 dRMSE -0.668 [-0.966, -0.376] dMAE -0.576 [-0.915, -0.231]
+smooth 173.8 15.342 11.985 dRMSE -0.993 [-1.367, -0.648] dMAE -0.924 [-1.357, -0.523]
+both 195.7 15.531 12.212 dRMSE -0.804 [-1.215, -0.417] dMAE -0.697 [-1.154, -0.267]
+Table 14, lead 4 threshold x 1.00
+   mse reach 14 median 82.0 | RM186 88.9 | RM1860 298.1
+   kl reach 16 median 74.0 diff -8.0 [-23.0, 12.5] | RM186 75.4 diff -13.438 [-36.688, 5.375] | RM1860 75.4 diff -222.688 [-559.439, 5.127]
+   smooth reach 16 median 90.0 diff 8.0 [-8.5, 26.0] | RM186 91.3 diff 2.438 [-18.250, 19.250] | RM1860 91.3 diff -206.812 [-539.316, 18.625]
+   both reach 16 median 96.5 diff 14.5 [2.0, 30.0] | RM186 98.9 diff 10.062 [-8.688, 25.688] | RM1860 98.9 diff -199.188 [-530.875, 25.189]
+Table 14, lead 4 threshold x 0.98
+   mse reach 6 median inf | RM186 150.8 | RM1860 1197.1
+   kl reach 12 median 116.0 | RM186 131.2 diff -19.625 [-47.688, 8.189] | RM1860 549.7 diff -647.375 [-1186.441, -100.500]
+   smooth reach 16 median 115.5 | RM186 121.3 diff -29.500 [-49.438, -9.500] | RM1860 121.3 diff -1075.750 [-1508.127, -640.125]
+   both reach 16 median 123.0 | RM186 124.9 diff -25.875 [-48.250, -3.125] | RM1860 124.9 diff -1072.125 [-1505.188, -635.375]
+Table 14, lead 4 threshold x 1.02
+   mse reach 16 median 46.5 | RM186 51.8 | RM1860 51.8
+   kl reach 16 median 54.0 | RM186 54.9 diff 3.188 [-4.375, 11.002] | RM1860 54.9 diff 3.188 [-4.375, 11.002]
+   smooth reach 16 median 70.5 | RM186 72.9 diff 21.188 [12.688, 30.062] | RM1860 72.9 diff 21.188 [12.688, 30.062]
+   both reach 16 median 72.5 | RM186 76.3 diff 24.562 [14.062, 35.000] | RM1860 76.3 diff 24.562 [14.062, 35.000]
+
+Table 15, lead 8
+mse 78.3 17.983 13.798 
+kl 78.7 17.923 13.749 dRMSE -0.060 [-0.473, 0.348] dMAE -0.049 [-0.506, 0.409]
+smooth 151.6 18.406 14.410 dRMSE 0.423 [-0.037, 0.946] dMAE 0.612 [0.100, 1.195]
+both 158.4 17.726 13.668 dRMSE -0.257 [-0.873, 0.363] dMAE -0.130 [-0.828, 0.577]
+Table 14, lead 8 threshold x 1.00
+   mse reach 14 median 65.5 | RM186 75.9 | RM1860 285.2
+   kl reach 15 median 65.0 diff -0.5 [-10.0, 9.0] | RM186 70.9 diff -5.000 [-24.562, 9.625] | RM1860 175.6 diff -109.625 [-338.750, 9.562]
+   smooth reach 16 median 84.0 diff 18.5 [11.0, 36.5] | RM186 88.9 diff 12.938 [-14.062, 34.627] | RM1860 88.9 diff -196.312 [-536.812, 34.562]
+   both reach 16 median 84.0 diff 18.5 [5.0, 38.5] | RM186 85.4 diff 9.438 [-16.875, 31.625] | RM1860 85.4 diff -199.812 [-537.938, 31.438]
+Table 14, lead 8 threshold x 0.98
+   mse reach 2 median inf | RM186 173.6 | RM1860 1638.3
+   kl reach 4 median inf | RM186 163.6 diff -9.938 [-27.375, 2.688] | RM1860 1419.1 diff -219.188 [-550.500, 2.688]
+   smooth reach 14 median 126.5 | RM186 137.4 diff -36.188 [-56.875, -14.438] | RM1860 348.6 diff -1289.688 [-1622.627, -861.061]
+   both reach 13 median 122.0 | RM186 134.1 diff -39.438 [-62.250, -12.062] | RM1860 450.0 diff -1188.312 [-1628.938, -639.438]
+Table 14, lead 8 threshold x 1.02
+   mse reach 16 median 38.0 | RM186 36.3 | RM1860 36.3
+   kl reach 16 median 39.0 | RM186 37.9 diff 1.562 [-2.188, 5.500] | RM1860 37.9 diff 1.562 [-2.188, 5.500]
+   smooth reach 16 median 57.0 | RM186 63.1 diff 26.812 [17.062, 38.312] | RM1860 63.1 diff 26.812 [17.062, 38.312]
+   both reach 16 median 61.5 | RM186 66.9 diff 30.625 [19.562, 42.250] | RM1860 66.9 diff 30.625 [19.562, 42.250]
+
+PM10 LSTM forecasts at update 93, filter with beta = 10
+full_lstm 4 mse_filtered - mse 0.00980 [0.00736, 0.01224] | both - kl_filtered -0.03597 [-0.28343, 0.21150] | direction [np.float64(0.522), np.float64(0.519), np.float64(0.515)]
+full_lstm 8 mse_filtered - mse 0.00086 [-0.00023, 0.00195] | both - kl_filtered 0.26878 [-0.01117, 0.54872] | direction [np.float64(0.507), np.float64(0.509), np.float64(0.513)]
+small_lstm 4 mse_filtered - mse -0.08231 [-0.09469, -0.06993] | both - kl_filtered 0.12336 [-0.15117, 0.39789] | direction [np.float64(0.504), np.float64(0.507), np.float64(0.505)]
+small_lstm 8 mse_filtered - mse -0.07267 [-0.08278, -0.06256] | both - kl_filtered 0.12431 [-0.20371, 0.45232] | direction [np.float64(0.511), np.float64(0.511), np.float64(0.505)]
+
+PM10 MLP forecasts at update 93, filter with beta = 10
+4 rmse {'mse': np.float64(16.4214), 'mse_filtered': np.float64(16.2643), 'smooth': np.float64(15.8499)} filtered - mse -0.157 [-0.183, -0.135] | trained - filtered -0.414 [-0.870, 0.067] | trained - mse -0.572 [-1.038, -0.080]
+4 mae {'mse': np.float64(13.0268), 'mse_filtered': np.float64(12.9113), 'smooth': np.float64(12.3427)} filtered - mse -0.116 [-0.133, -0.100] | trained - filtered -0.569 [-1.054, -0.050] | trained - mse -0.684 [-1.178, -0.164]
+4 increment_mae_all {'mse': np.float64(5.8387), 'mse_filtered': np.float64(4.63), 'smooth': np.float64(5.0633)} filtered - mse -1.209 [-1.324, -1.091] | trained - filtered 0.433 [0.319, 0.620] | trained - mse -0.775 [-0.960, -0.551]
+4 increment_mae_large {'mse': np.float64(20.053), 'mse_filtered': np.float64(20.4154), 'smooth': np.float64(20.3944)} filtered - mse 0.362 [0.318, 0.407] | trained - filtered -0.021 [-0.044, 0.005] | trained - mse 0.341 [0.290, 0.391]
+4 direction_accuracy_large {'mse': np.float64(0.5304), 'mse_filtered': np.float64(0.5592), 'smooth': np.float64(0.5132)} filtered - mse 0.029 [0.022, 0.035] | trained - filtered -0.046 [-0.054, -0.038] | trained - mse -0.017 [-0.025, -0.009]
+8 rmse {'mse': np.float64(18.6076), 'mse_filtered': np.float64(18.4073), 'smooth': np.float64(17.5354)} filtered - mse -0.200 [-0.227, -0.177] | trained - filtered -0.872 [-1.288, -0.445] | trained - mse -1.072 [-1.484, -0.652]
+8 mae {'mse': np.float64(14.4255), 'mse_filtered': np.float64(14.2806), 'smooth': np.float64(13.436)} filtered - mse -0.145 [-0.165, -0.128] | trained - filtered -0.845 [-1.295, -0.384] | trained - mse -0.989 [-1.433, -0.536]
+8 increment_mae_all {'mse': np.float64(5.9934), 'mse_filtered': np.float64(4.6384), 'smooth': np.float64(5.0105)} filtered - mse -1.355 [-1.474, -1.242] | trained - filtered 0.372 [0.332, 0.411] | trained - mse -0.983 [-1.104, -0.862]
+8 increment_mae_large {'mse': np.float64(20.2896), 'mse_filtered': np.float64(20.4412), 'smooth': np.float64(20.436)} filtered - mse 0.152 [0.113, 0.187] | trained - filtered -0.005 [-0.029, 0.018] | trained - mse 0.146 [0.103, 0.189]
+8 direction_accuracy_large {'mse': np.float64(0.5129), 'mse_filtered': np.float64(0.5333), 'smooth': np.float64(0.4986)} filtered - mse 0.020 [0.014, 0.027] | trained - filtered -0.035 [-0.044, -0.026] | trained - mse -0.014 [-0.021, -0.008]
+
+PM10 MLP forecasts at the validation-selected checkpoints, filter with beta = 10
+4 rmse {'mse': np.float64(16.3353), 'mse_filtered': np.float64(16.1601), 'smooth': np.float64(15.3423)} filtered - mse -0.175 [-0.209, -0.147] | trained - filtered -0.818 [-1.195, -0.476] | trained - mse -0.993 [-1.367, -0.648]
+4 mae {'mse': np.float64(12.9084), 'mse_filtered': np.float64(12.7912), 'smooth': np.float64(11.9848)} filtered - mse -0.117 [-0.140, -0.097] | trained - filtered -0.806 [-1.247, -0.404] | trained - mse -0.924 [-1.357, -0.523]
+4 increment_mae_all {'mse': np.float64(5.8524), 'mse_filtered': np.float64(4.6302), 'smooth': np.float64(4.9087)} filtered - mse -1.222 [-1.322, -1.125] | trained - filtered 0.279 [0.215, 0.350] | trained - mse -0.944 [-1.050, -0.827]
+4 increment_mae_large {'mse': np.float64(20.0203), 'mse_filtered': np.float64(20.4127), 'smooth': np.float64(20.4014)} filtered - mse 0.392 [0.346, 0.439] | trained - filtered -0.011 [-0.042, 0.016] | trained - mse 0.381 [0.319, 0.444]
+4 direction_accuracy_large {'mse': np.float64(0.5314), 'mse_filtered': np.float64(0.5639), 'smooth': np.float64(0.5141)} filtered - mse 0.032 [0.024, 0.041] | trained - filtered -0.050 [-0.062, -0.038] | trained - mse -0.017 [-0.026, -0.009]
+8 rmse {'mse': np.float64(17.9828), 'mse_filtered': np.float64(17.761), 'smooth': np.float64(18.4061)} filtered - mse -0.222 [-0.264, -0.185] | trained - filtered 0.645 [0.182, 1.172] | trained - mse 0.423 [-0.037, 0.946]
+8 mae {'mse': np.float64(13.798), 'mse_filtered': np.float64(13.6269), 'smooth': np.float64(14.41)} filtered - mse -0.171 [-0.211, -0.137] | trained - filtered 0.783 [0.260, 1.380] | trained - mse 0.612 [0.100, 1.195]
+8 increment_mae_all {'mse': np.float64(6.0919), 'mse_filtered': np.float64(4.638), 'smooth': np.float64(4.9246)} filtered - mse -1.454 [-1.704, -1.261] | trained - filtered 0.287 [0.245, 0.331] | trained - mse -1.167 [-1.426, -0.970]
+8 increment_mae_large {'mse': np.float64(20.3251), 'mse_filtered': np.float64(20.444), 'smooth': np.float64(20.4434)} filtered - mse 0.119 [0.082, 0.157] | trained - filtered -0.001 [-0.015, 0.013] | trained - mse 0.118 [0.082, 0.155]
+8 direction_accuracy_large {'mse': np.float64(0.5125), 'mse_filtered': np.float64(0.5237), 'smooth': np.float64(0.5)} filtered - mse 0.011 [0.006, 0.016] | trained - filtered -0.024 [-0.034, -0.014] | trained - mse -0.013 [-0.022, -0.004]

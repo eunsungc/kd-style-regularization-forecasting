@@ -1,0 +1,35 @@
+# PM10 and synthetic MLP analyses
+
+These files accompany the PM10 and advection–diffusion experiments. They contain training-seed metrics, summary tables, and code for comparing the MSE and smoothness MLPs at the same optimizer update. The PM10 four-arm threshold analysis is also included. The raw PM10 observations and model checkpoints are excluded because permission for public redistribution of the archived observations is undocumented.
+
+## Reproduce Table 21 (PM10)
+
+Run `python3 code/reproduce_table16.py --out-dir reproduced` from the repository root. The script uses only the Python standard library (3.9 or later). It checks all 42 reported metrics against `tables/pm10_table16.csv`.
+
+The 96 rows in `data/pm10_table16_seed_metrics.csv` give test RMSE and MAE for each network, loss, horizon and seed. V denotes the checkpoint with minimum validation RMSE (seeds 2000–2007). The fixed update 93 uses seeds 4300–4315. The script checks the latter RMSEs against `data/pm10_fixed_seed_metrics.json`. The persistence, least-squares and ridge errors come from `data/pm10_pilot_and_baselines.json`. Skill is the mean of 100 × (1 − RMSE² / persistence RMSE²) over seeds, computed before rounding. These inputs reproduce the table from derived errors. They contain no individual observations or forecasts.
+
+## Reproduce the tables
+
+From the repository root, run `python3 code/reproduce.py` with Python 3.9 or later. The script uses the standard library, reads the released data, and checks every exported cell against the reference CSVs. To retain the recalculated tables, use `python3 code/reproduce.py --out-dir reproduced`. The reference files remain in `tables/`.
+
+For the eight-panel synthetic figure, use `python3 code/summarize_synthetic_fixed.py data/synthetic_fixed_seed_metrics.json --out-dir synthetic_plot --format pdf` with Matplotlib installed. The figure plots mean within-seed percentage reductions. Positive values favor smoothness.
+
+## Files and units of analysis
+
+- `data/pm10_fixed_seed_metrics.json` contains test RMSE at five fixed updates and at each arm's first sustained validation crossing. The 16 final seeds are 4300–4315. A row can serve several roles when their update numbers coincide. The two MSE nonattainers at either horizon contribute to the fixed-update comparison and to the smoothness-defined crossing comparison. They have no MSE-defined crossing. Errors are in the stored PM10 target units.
+- `tables/pm10_fixed.csv` gives all 14 equal-update PM10 comparisons. The primary fixed update is 93 (1.5 PM10 epochs). The interval is the central 95% percentile range from 20,000 bootstrap resamples of paired seed differences. A negative smoothness-minus-MSE difference favors smoothness.
+- `data/pm10_checkpoint_metrics.json` gives 462 derived error measurements across best-validation and threshold checkpoints. The scale factors 0.98, 1.00, and 1.02 refer to stricter, primary, and looser validation targets calibrated on four seeds distinct from the evaluation seeds. Every first crossing requires three consecutive checks. An absent threshold checkpoint means that the run missed that target.
+- `tables/pm10_thresholds.csv` gives attainment for all 16 seeds and conditional mean updates and test RMSE. In the rows labeled `successful_arm`, the averaging cohort comprises successful runs of the indicated arm. In the rows labeled `all_four_succeeded`, exactly the same successful seeds enter the means of all four arms. Nonattaining runs receive no imputed update count.
+- `data/pm10_threshold_intervals.json` preserves the original seed-bootstrap interval estimates for the four-arm study at all three thresholds, including the pair-specific cohorts. The portable script independently reconstructs the four-arm means and counts from the 462 archived summaries. It does not regenerate the original NumPy bootstrap draws for that analysis.
+- `data/pm10_pilot_and_baselines.json` contains the coefficient search and boundary diagnostics and the persistence, ordinary least squares, and ridge results. These are deterministic reference forecasts on the same test period.
+- `data/synthetic_fixed_seed_metrics.json` contains 32,000 clean test RMSE values for two horizons, four label-noise levels, five seeds, two objectives, and all 400 updates. The labels are noisy for training. The error in this file uses the clean analytical solution.
+- `tables/selected_updates.csv` contains the five specified updates (62, 93, 124, 186, 400) in each synthetic condition. `tables/all_updates.csv` contains the same metrics at every update. `tables/per_seed_trajectories.csv` gives both errors and their signed difference for each seed and update. `paired_reduction_pct` averages the five within-seed percentage reductions. `reduction_pct_of_means` divides the difference of the two means by mean MSE-arm RMSE, with positive values indicating a reduction. The two percentages can differ. The synthetic confidence intervals use a paired t distribution with four degrees of freedom. They apply pointwise.
+- `data/original_paired_contrasts.json` gives seed differences and the original-cohort percentile intervals for adding KL, factorial interactions, and the high-noise transport contrast at the best validation checkpoint.
+- `data/trajectory_and_block_diagnostics.json` and `diagnostics/trajectory_methods.md` document block resampling of PM10 forecast origins and adjacent-change diagnostics. The figure in `diagnostics/trajectory_example.pdf` shows a simulated trajectory and pooled change errors. The resampling summaries are supplied as estimates. Recomputing them from per-origin predictions would require data beyond the per-seed errors in this repository.
+- `code/generate_transport.py` generates the synthetic data independently of the metrics. With NumPy installed, run `python3 code/generate_transport.py generated_transport`. The output contains train/validation/test arrays and training scalers. This utility generates the inputs and targets only.
+
+## How the simulation targets are formed
+
+The generator evaluates five Fourier modes at 32 locations on a periodic domain using velocity 0.4, diffusivity 0.01, and time increment 0.25. Training, validation, and test use 1,024, 256, and 1,024 independent trajectories drawn with seeds 5101, 5102, and 5103. Each example uses five noisy input profiles. In each split's NPZ, `clean_future[:, lead:lead+4]` is the clean target for lead 4 or 8. To obtain the observed target, add `eta * lead_clean_sd * label_eps[:, lead:lead+4]`, using the matching horizon-specific training standard deviation from `scalers.npz`. Use `(observed_target - ym) / ys` to form its standardized training value. The label-noise ratio eta takes values 0, 0.1, 0.25, and 0.5. The same underlying clean and noise draws are used at all four levels. All fixed-update runs retained the original validation-selected coefficients.
+
+The uncertainty intervals use the observed seeds or forecast origins as specified. They do not quantify uncertainty over independently sampled cities, test periods, or newly generated simulation datasets.

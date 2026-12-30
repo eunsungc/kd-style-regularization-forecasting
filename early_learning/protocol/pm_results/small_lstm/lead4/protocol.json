@@ -1,0 +1,90 @@
+{
+  "model": "small_lstm",
+  "lead": 4,
+  "n_parameters": 382016,
+  "arms": {
+    "mse": [
+      0.0,
+      0.0
+    ],
+    "kl": [
+      0.1,
+      0.0
+    ],
+    "both": [
+      0.1,
+      10.0
+    ]
+  },
+  "temperature": 3.0,
+  "fixed_updates": [
+    31,
+    62,
+    93,
+    124,
+    186
+  ],
+  "primary_fixed": 93,
+  "early_budget": 186,
+  "threshold": 21.139923477509132,
+  "threshold_rule": {
+    "threshold": 21.139923477509132,
+    "per_seed_minimum_three_check_max": [
+      21.139923477509132,
+      19.885222246565522,
+      19.713177383703783,
+      20.54367658510243,
+      20.66932215329165,
+      20.064244713723255,
+      20.48445975204903,
+      20.25584969805652
+    ],
+    "rule": "max over reference seeds of each minimum rolling-three validation maximum; excludes update0 from goal construction"
+  },
+  "threshold_seeds": [
+    2000,
+    2001,
+    2002,
+    2003,
+    2004,
+    2005,
+    2006,
+    2007
+  ],
+  "source": "observation_kd_20261113/results/goals.json, archived copy in analysis/summary.json",
+  "eval_seeds": [
+    4300,
+    4301,
+    4302,
+    4303,
+    4304,
+    4305,
+    4306,
+    4307,
+    4308,
+    4309,
+    4310,
+    4311,
+    4312,
+    4313,
+    4314,
+    4315
+  ],
+  "validation_every": 4,
+  "earliest_confirmation": 12,
+  "last_possible_confirmation": 184,
+  "beta_source": "PM10 MLP revision validation selected 10 for both lead windows; fixed transfer without LSTM retuning",
+  "smoothness": "(1-alpha)*beta times mean squared adjacent forecast differences in standardized units",
+  "coefficients": "(1-alpha)*(MSE + beta*smoothness) + alpha*9*KL(target || prediction)",
+  "learning_rate": 0.001,
+  "batch_size": 256,
+  "gpu": "NVIDIA RTX 6000 Ada Generation",
+  "torch": "2.6.0+cu118",
+  "dependency_sha256": {
+    "run_pm10_kl.py": "c9e0e728d559105f9abb5bc52a0b4798edff9f27e5d912c1554bb194691bf7a5",
+    "models.py": "653e4e5f7728b47353d1b46a34d1e97676443f7ecb408fbe70ebf6c1d07e85c2",
+    "revision_pm10.py": "081bbb9d4fe75faf86afe869204a80190a956aa41ec51eb141425be249bb4483",
+    "run_observation.py": "4f7f08eaf96712d9f054ad2726c0c7bb77409105b965703605ebcefd797a84f3",
+    "archived_goals.json": "f6902ee3be468740f0fad64107719320e2835f0ef3128c6c70fea0a3a8cc43ae"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "models": [
+    "full_lstm",
+    "small_lstm"
+  ],
+  "leads": [
+    4,
+    8
+  ],
+  "noises": [
+    0.0,
+    0.1,
+    0.25,
+    0.5
+  ],
+  "evaluation_seeds": [
+    3100,
+    3101,
+    3102,
+    3103,
+    3104
+  ],
+  "calibration_seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004
+  ],
+  "transferred_beta_pilot_seeds": [
+    1000,
+    1001
+  ],
+  "betas": {
+    "4/0": 0.01,
+    "4/0.1": 0.01,
+    "4/0.25": 0.1,
+    "4/0.5": 0.1,
+    "8/0": 0.001,
+    "8/0.1": 0.1,
+    "8/0.25": 0.1,
+    "8/0.5": 1.0
+  },
+  "alpha": 0.1,
+  "temperature": 3,
+  "beta_file_sha256": "ffcd89446d88b73c0b8c0176ef5a7477efb8eef71669571c4569a4bd1c5d5102",
+  "checkpoints": [
+    93,
+    400
+  ],
+  "steps": 400,
+  "validation_interval": 4,
+  "batch_size": 256,
+  "objective": "(1-alpha)*(MSE + beta*mean(diff(s)**2)) + alpha*9*KL(softmax(y/3)||softmax(s/3)); alpha=beta=0 control",
+  "data_scope": "previously examined simulation bank; fresh optimizer seeds",
+  "initial_seed_rule": "same initialization and sample order per seed and architecture",
+  "goal_rule": "max of old five within-model and within-noise MSE minima of three consecutive positive-step noisy validation maxima",
+  "source_sha256": "7ddbc96603c647857aa0a6e931ff284aa75d480235fa808d365d31e933e8c231",
+  "driver_sha256": "adea310a3049e5d7d6918368ef62ad7d54055c5667135b064c3a91ce48de94a2",
+  "registry_sha256": "98f0268e11f3c3d996861f6aa94afede3b339aa4a3d2129eb0aff22925d71784",
+  "bank_sha256": "eb10ff05b335cf167f806ede02295410f9d91224e86c6236b465b9c42c840b67",
+  "numpy": "1.26.4",
+  "torch": "2.6.0+cu118"
+}

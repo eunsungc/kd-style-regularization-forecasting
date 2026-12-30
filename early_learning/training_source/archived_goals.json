@@ -1,0 +1,86 @@
+{
+  "4/full_lstm": {
+    "threshold": 20.06874014805143,
+    "per_seed_minimum_three_check_max": [
+      19.39506368483609,
+      20.06874014805143,
+      19.117611900481947,
+      18.9430302292522,
+      19.33093338742472,
+      18.933725996166206,
+      18.660855996577624,
+      19.828662837790574
+    ],
+    "rule": "max over reference seeds of each minimum rolling-three validation maximum; excludes update0 from goal construction"
+  },
+  "4/small_lstm": {
+    "threshold": 21.139923477509132,
+    "per_seed_minimum_three_check_max": [
+      21.139923477509132,
+      19.885222246565522,
+      19.713177383703783,
+      20.54367658510243,
+      20.66932215329165,
+      20.064244713723255,
+      20.48445975204903,
+      20.25584969805652
+    ],
+    "rule": "max over reference seeds of each minimum rolling-three validation maximum; excludes update0 from goal construction"
+  },
+  "4/mlp": {
+    "threshold": 19.405644706706273,
+    "per_seed_minimum_three_check_max": [
+      19.405644706706273,
+      18.205396056695413,
+      18.474709939741718,
+      18.441221714691082,
+      18.57748726684906,
+      18.69610673671151,
+      18.244334299511014,
+      19.386137857609718
+    ],
+    "rule": "max over reference seeds of each minimum rolling-three validation maximum; excludes update0 from goal construction"
+  },
+  "8/full_lstm": {
+    "threshold": 22.59400918325252,
+    "per_seed_minimum_three_check_max": [
+      22.390366612758484,
+      22.58168741781359,
+      22.5503760142702,
+      21.5791241801898,
+      21.400018382664175,
+      22.59400918325252,
+      22.05934170325662,
+      21.21506080462839
+    ],
+    "rule": "max over reference seeds of each minimum rolling-three validation maximum; excludes update0 from goal construction"
+  },
+  "8/small_lstm": {
+    "threshold": 24.096674088699277,
+    "per_seed_minimum_three_check_max": [
+      23.637171986697986,
+      22.945743822680534,
+      22.89952209695939,
+      22.622117994705675,
+      24.096674088699277,
+      23.23422576016369,
+      22.314187877975918,
+      22.460377737497243
+    ],
+    "rule": "max over reference seeds of each minimum rolling-three validation maximum; excludes update0 from goal construction"
+  },
+  "8/mlp": {
+    "threshold": 21.982667666137143,
+    "per_seed_minimum_three_check_max": [
+      21.982667666137143,
+      21.55126651311078,
+      21.798210728149954,
+      21.40843578226926,
+      21.729421187070322,
+      21.445395000269095,
+      21.75118997927218,
+      21.55025890809588
+    ],
+    "rule": "max over reference seeds of each minimum rolling-three validation maximum; excludes update0 from goal construction"
+  }
+}

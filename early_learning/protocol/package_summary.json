@@ -1,0 +1,44 @@
+{
+  "earlier_package_sha256": "16518a54b84374b08715542cc60d7c8e28e01f0d936007e697dd31db892a6806",
+  "original_training_archive_sha256": "4328fa18e2ea71edab65ab52bf8459167751e908dd3644e0c27b6b5bee68a041",
+  "early_validation_records": 33264,
+  "training_runs": 432,
+  "matched_groups": 144,
+  "independent_pm10_evaluation_seeds": [
+    4300,
+    4301,
+    4302,
+    4303,
+    4304,
+    4305,
+    4306,
+    4307,
+    4308,
+    4309,
+    4310,
+    4311,
+    4312,
+    4313,
+    4314,
+    4315
+  ],
+  "independent_synthetic_evaluation_seeds": [
+    3100,
+    3101,
+    3102,
+    3103,
+    3104
+  ],
+  "fixed_comparison_steps": {
+    "PM10": [
+      93,
+      186
+    ],
+    "synthetic": [
+      93,
+      400
+    ]
+  },
+  "common_seed_initialization": true,
+  "common_seed_minibatch_order": true
+}
